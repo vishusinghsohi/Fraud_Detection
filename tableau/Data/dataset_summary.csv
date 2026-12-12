@@ -1,0 +1,7 @@
+Metric,Value
+Total transactions,6362620
+Labeled fraud,8213
+Legitimate,6354407
+Dataset fraud rate,0.001290820448180152
+Test transactions,1908786
+Predicted fraud alerts,103174

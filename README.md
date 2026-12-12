@@ -24,14 +24,18 @@ A machine learning project that analyzes financial transactions and predicts pot
 5. Save the model with Joblib and load it in Streamlit.
 6. Manage source code with GitHub and deploy the application on Snowflake.
 
+## Tableau Fraud Risk Dashboard
+
+[Tableau data and dashboard setup](tableau/) — notebook-backed fraud risk rates, model performance and confusion matrix. A separate data-preparation script supports richer transaction-level aggregate views when the original CSV is available. The existing Streamlit prediction app remains unchanged.
+
 ## Model Performance
 
 | Metric | Test result |
 | --- | ---: |
-| Accuracy | 94% |
-| Fraud recall | ~95% |
-| Fraud precision | ~2% |
-| Fraud F1-score | 0.04 |
+| Accuracy | 94.71% |
+| Fraud recall | 94.72% |
+| Fraud precision | 2.26% |
+| Fraud F1-score | 0.0442 |
 
 **Key finding:** The model detects most fraudulent transactions in the test set, but its low precision means it flags many legitimate transactions. Improving precision is a priority. **This is an educational prototype, not a production fraud detection system.**
 

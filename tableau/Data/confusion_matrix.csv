@@ -1,0 +1,5 @@
+Actual,Predicted,Transactions
+Legitimate,Legitimate,1805482
+Legitimate,Fraud,100840
+Fraud,Legitimate,130
+Fraud,Fraud,2334
